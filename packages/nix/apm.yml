@@ -1,0 +1,9 @@
+name: nix
+version: 0.1.0 # x-release-please-version
+description: Nix-managed application settings.
+author: JacobPEvans
+license: Apache-2.0
+includes: auto
+dependencies:
+  apm:
+    - jpe-ai-agents/agent-skills/packages/core#v0
